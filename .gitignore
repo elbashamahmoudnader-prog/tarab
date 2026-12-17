@@ -1,0 +1,10 @@
+*.exe
+*.zip
+*.wav
+!src/freesounds/*.wav
+settings.json
+settings.json.bad
+latency.txt
+Loops/
+Sounds/
+SoundFonts/

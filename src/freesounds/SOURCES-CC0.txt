@@ -1,0 +1,14 @@
+Organa - free percussion samples bundled with the program (all CC0 / public domain dedication).
+
+FreePats "World percussion" (https://github.com/freepats/world-percussion)
+  License: Creative Commons Zero v1.0 (CC0), per the repository LICENSE.txt and README.
+  Recorded by Xavimart, Gonzalo and Roberto (zenvoid.org).
+  Files here: darbuka-doom, darbuka-tak, darbuka-pa, tambourine, handclap.
+
+Versilian Community Sample Library, VCSL (https://github.com/sgossner/VCSL)
+  License: Creative Commons Zero v1.0 (CC0), per the repository LICENSE.
+  By Versilian Studios LLC / Sam Gossner.
+  Files here: fingercymbals-zills (Finger Cymbals), framedrum-daff (Frame Drum), darbuka-vcsl-1, darbuka-vcsl-3.
+
+The files were converted to mono 44.1 kHz WAV and shortened. Nothing else was changed.
+CC0 text: https://creativecommons.org/publicdomain/zero/1.0/
